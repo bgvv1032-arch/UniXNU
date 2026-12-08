@@ -1,3 +1,4 @@
+<img width="720" height="1604" alt="279" src="https://github.com/user-attachments/assets/f52058fe-d02b-4d9a-84e5-3b0723ec0899" />
 # Port a device
 
 UniXNU runs iOS or macOS on ARM64 devices through UEFI. The [welcome page](/porting/) explains the architecture. Follow the eight steps
